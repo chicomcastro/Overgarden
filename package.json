@@ -17,7 +17,7 @@
     "test:net": "node tests/net/online.mjs"
   },
   "dependencies": {
-    "ws": "^8.18.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "playwright": "^1.49.0"
